@@ -13,6 +13,9 @@
 * 字段注解
 * 元数据注解
 
+> 当前的 Angular 版本是 2.0.0 。请参考 [变更记录](https://github.com/angular/angular/blob/master/CHANGELOG.md) 了解最新的增强、修复和破坏性变更。
+
+
 ## 首页
 
 ## 核心文档
