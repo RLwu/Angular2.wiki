@@ -17,6 +17,8 @@
 
 ## 语种
 
+接下来我将要用 TypeScript 来写 Angular2 , 也可以用 JavaScript 或者 Dart . 但是,API参考手册以及附件文档章节在 JavaScript 语种下不可用,官方建议TypeScript 版本 .
+
 * [Angular for TypeScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Typescript)
 * [Angular for JavaScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Javascript)
 * [Angular for Dart](https://github.com/RLwu/Angular2/wiki/Angular-for-Dart)
