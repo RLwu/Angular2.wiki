@@ -10,12 +10,3 @@
 
 文件结构
 
-```
-angular-quickstart
-   app
-      app.component.js
-      app.module.js
-      main.js
-   index.html
-   styles.css
-```
