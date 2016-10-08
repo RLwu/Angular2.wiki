@@ -17,7 +17,7 @@
 
 ## 核心文档
 
-### 快速起步
+### [快速起步](https://github.com/RLwu/Angular2/wiki/Angular-for-Javascript)
 
 ### 开发指南
 
