@@ -19,4 +19,4 @@
 
 * [Angular for TypeScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Typescript)
 * [Angular for JavaScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Javascript)
-* 
+* [Angular for Dart](https://github.com/RLwu/Angular2/wiki/Angular-for-Dart)
