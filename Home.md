@@ -17,6 +17,6 @@ Welcome to the Angular2 wiki!
 
 ## 语种
 
-* TypeScript 
+* [Angular for TypeScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Typescript)
 * JavaScript 
 * Dart 
