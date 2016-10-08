@@ -14,3 +14,9 @@ Welcome to the Angular2 wiki!
 * 类型注解
 * 字段注解
 * 元数据注解
+
+## 语种
+
+* TypeScript 
+* JavaScript 
+* Dart 
