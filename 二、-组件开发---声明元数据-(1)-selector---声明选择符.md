@@ -10,11 +10,11 @@ selector属性应当被指定为一个CSS选择符，比如：
 class EzOne{}
 ```
 
-将匹配：<ez-one>...</ez-one>
+将匹配：`<ez-one>...</ez-one>`
 
 **CSS类选择符**
 
-下面的组件示例将匹配： <any class="ez-two">...</any>
+下面的组件示例将匹配： `<any class="ez-two">...</any>`
 
 ```
 @Component({selector:".ez-two",template:"CSSCLASS-SELECTOR"})
@@ -23,7 +23,7 @@ class EzTwo{}
 
 **属性选择符**
 
-下面的示例将匹配：<any ez-three>...</any>
+下面的示例将匹配：`<any ez-three>...</any>`
 
 ```
 @Component({selector:"[ez-three]",template:"ATTR-SELECTOR"})
@@ -32,7 +32,7 @@ class EzThree{}
 
 **属性值选择符**
 
-下面的示例将匹配：<any ez-four='123'>...</any>
+下面的示例将匹配：`<any ez-four='123'>...</any>`
 
 ```
 @Component({selector:"[ez-four=123]",template:"ATTRVAL-SELECTOR"})
