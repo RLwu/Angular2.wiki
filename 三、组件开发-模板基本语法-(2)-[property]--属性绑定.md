@@ -20,3 +20,26 @@
 //正确，Angular2识别出常量字符串作为属性textContent的值
 @Component({template:`<h1 textContent="Hello,Angular2"></h1>`})
 ```
+
+### 例子
+
+```
+import {Component} from "angular2/core";
+import {bootstrap} from "angular2/platform/browser";
+
+@Component({
+	selector:"ez-app",
+	template:`<h1 [style.color]="color">Hello,Angular2</h1>`
+})
+class EzApp{
+	constructor(){
+		this.color = "red";
+//使EzApp组件的标题颜色每秒钟随机变化一次
+      	setInterval(()=>{
+        	this.color = "RGB(" + parseInt(Math.random() * 255) + "," + parseInt(Math.random() * 255) + 					"," + parseInt(Math.random() * 255) + ")";
+        },1000);
+	}
+}
+		
+bootstrap(EzApp);
+```
