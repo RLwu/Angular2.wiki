@@ -36,3 +36,47 @@
     templateUrl : "ezcomp-tpl.html"
 })
 ```
+
+### 例子
+
+```
+<!--index.html-->
+
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+    <title>ComponentMetadat.template</title>
+</head>
+<body>
+    <ez-app><img src="img/wait.gif"></ez-app>
+    <script type="text/javascript" src="lib/angular2.beta.stack.min.js"></script>
+</body>
+</html>
+
+```
+
+```
+<!--app/app.component.ts-->
+
+import {Component} from "angular2/core";
+import {bootstrap} from "angular2/platform/browser";
+
+@Component({
+	selector : "ez-app",
+	template : `
+		<h1>Hello,Angular2</h1>
+		<p>
+			使用ES6开发Angular2应用的一个好处就是，可以不用拼接模板字符串了。
+		</p>
+		<ul>
+			<li>在模板中可以使用任何标准的HTML元素</li>
+			<li>如果模板定义在单独的文件里，可以使用templateUrl引入</li>
+		</ul>
+	`
+})
+class EzApp{}
+
+bootstrap(EzApp);
+
+```
