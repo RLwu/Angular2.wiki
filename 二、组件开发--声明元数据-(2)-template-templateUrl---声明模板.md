@@ -80,3 +80,5 @@ class EzApp{}
 bootstrap(EzApp);
 
 ```
+
+> 下一节：[styles/styleUrls - 设置样式](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91-%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(3)-styles-styleUrls-%E8%AE%BE%E7%BD%AE%E6%A0%B7%E5%BC%8F)
