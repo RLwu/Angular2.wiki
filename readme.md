@@ -97,9 +97,9 @@ npm run typings install
 ```
 mkdir app
 
-app/app.module.ts -->这里是应用的入口点
-
 ```
+
+app/app.module.ts -->这里是应用的入口点
 
 使用下列内容创建 app/app.module.ts 文件：
 
@@ -131,7 +131,7 @@ QuickStart 应用不做别的，也就先不需要其它模块。在真实的应
 
 组件是 Angular 应用的基本构造块。每个组件都会通过与它相关的模板来控制屏幕上的一小块（视图）。
 
-使用下列内容创建组件文件 app/app.component.ts:
+**使用下列内容创建组件文件** app/app.component.ts:
 
 ```
 //app/app.component.ts
@@ -193,14 +193,6 @@ import { AppModule } from './app.module';
 const platform = platformBrowserDynamic();
 platform.bootstrapModule(AppModule);
 ```
-
-### 定义应用的宿主页面
-
-```
-index.html
-style.css
-```
-这些代码初始化了应用所在的平台，然后使用此平台引导你的 AppModule 。
 
 **为什么要分别创建 main.ts 、应用模块 和应用组件的文件呢？**
 应用的引导过程与 创建模块或者 展现视图是相互独立的关注点。如果该组件不会试图运行整个应用，那么测试它就会更容易。
