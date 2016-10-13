@@ -5,9 +5,10 @@
 
 
 ## Quick start
-* [官方文档链接](https://angular.io/docs/ts/latest/quickstart.html)
 
-现在用TypeScript构建一个应用
+> 官方文档链接：[https://angular.io/docs/ts/latest/quickstart.html](https://angular.io/docs/ts/latest/quickstart.html)
+
+### 现在用TypeScript构建一个应用
 
 ### Installing TypeScript
 
@@ -39,30 +40,42 @@
 
 ### 步骤 1 ：创建并配置此项目
 
-* 创建工作目录
+* **创建工作目录**
 
 使用终端窗口，为项目创建目录，并进入此目录
+
 ```
 mkdir angular2-app
 cd angular2-app
 ```
 
 
-* 创建工作目录
+* **创建配置文件**
 
-package.json 用来标记出本项目所需的 npm 依赖包。<br/>
-tsconfig.json 定义了 TypeScript 编译器如何从项目源文件生成 JavaScript 代码。<br/>
-typings.json 为那些 TypeScript 编译器无法识别的库提供了别的定义文件。<br/>
-systemjs.config.js 为模块加载器提供了该到哪里查找应用模块的信息，并注册了所有必备的依赖包。 它还包括文档中后面的例子需要用到的包。<br/>
+* package.json 用来标记出本项目所需的 npm 依赖包。<br/>
+* tsconfig.json 定义了 TypeScript 编译器如何从项目源文件生成 JavaScript 代码。<br/>
+* typings.json 为那些 TypeScript 编译器无法识别的库提供了别的定义文件。<br/>
+* systemjs.config.js 为模块加载器提供了该到哪里查找应用模块的信息，并注册了所有必备的依赖包。 它还包括文档中后面的例子需要用到的包。<br/>
+
+要了解这些配置文件的更多知识，参见 [npm 包配置指南](https://angular.cn/docs/ts/latest/guide/npm-packages.html) 和 [TypeScript 配置指南](https://angular.cn/docs/ts/latest/guide/typescript-configuration.html#!#tsconfig) 。
 
 
+* **安装依赖包**
 
-* 安装依赖包
+使用 npm 命令来安装 package.json 中列出的依赖包。请在终端窗口 ( 或 Windows 的 cmd 窗口 ) 中输入下列命令：
+
 ```
 
 npm install 
 
 ```
+
+在安装期间可能出现红色的错误信息，你还会看到 npm WARN 信息。不过不用担心，只要末尾处没有 npm ERR! 信息就算成功了。
+
+你现在应该得到了如下结构：
+
+<img src="images/ng2.jpg"/>
+
 * 如果没有typings目录，需手动安装
 
 ```
@@ -70,9 +83,16 @@ npm run typings install
 
 ```
 
-### 创建应用
+现在，你可以开始写代码了！
 
-* 在根目录下创建APPModule
+
+### 步骤 2 ：创建应用
+
+我们用 NgModules 把 Angular 应用组织成了一些功能相关的代码块。 Angular 本身也被拆成了一些独立的 Angular 模块。 这让你可以只导入你应用中所需的 Angular 部件，以得到较小的文件体积。
+
+每个 Angular 应用都至少有一个模块： 根模块 ，在这里它叫做 AppModule 。
+
+** 在应用的根目录下创建 app 子目录：
 
 ```
 mkdir app
@@ -81,7 +101,31 @@ app/app.module.ts -->这里是应用的入口点
 
 ```
 
-### 创建组件并添加到应用中
+使用下列内容创建 app/app.module.ts 文件：
+
+```
+// app/app.module.ts
+
+COPY CODE
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+
+@NgModule({
+  imports:      [ BrowserModule ]
+})
+export class AppModule { }
+```
+
+这里是应用的入口点。
+
+由于 QuickStart 是运行在浏览器中的 Web 应用，所以根模块需要从 @angular/platform-browser 中导入 BrowserModule 并添加到 imports 数组中。
+
+这是要让最小的应用在浏览器中运行时，对 Angular 的最低需求。
+
+QuickStart 应用不做别的，也就先不需要其它模块。在真实的应用中，我们可能还得导入 FormsModule 、 RouterModule 和 HttpModule 。
+
+
+### 步骤 3 ：创建组件并添加到应用中
 
 > 每个组件都会通过它相关的模块老控制屏幕上的一小块
 
