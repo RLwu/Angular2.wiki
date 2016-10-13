@@ -22,3 +22,78 @@
 * [Angular for TypeScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Typescript)
 * [Angular for JavaScript ](https://github.com/RLwu/Angular2/wiki/Angular-for-Javascript)
 * [Angular for Dart](https://github.com/RLwu/Angular2/wiki/Angular-for-Dart)
+
+##  快速上手
+
+    1. Why Angular2
+    2. ES6工具链
+    3. 初识Angular2
+    4. 注解/Annotation
+    5. 小结
+    
+##  组件开发 - 声明元数据
+ 
+    1. selector - 声明选择符
+    2. template/templateUrl - 声明模板
+    3. styles/styleUrls - 设置样式
+    4. properties - 声明属性
+    5. events - 声明事件
+    6. directives - 引用指令
+
+##  组件开发 - 模板基本语法
+
+    1. {{model}} - 文本插值
+    2. [property] - 属性绑定
+    3. (event) - 事件绑定
+    4. #var - 局部变量
+
+##  组件开发 - 在模板中使用预置指令
+ 
+    1. NgStyle - 内联样式
+    2. NgClass - 样式类
+    3. NgIf- 条件逻辑
+    4. NgSwitch - 分支逻辑
+    5. NgFor - 循环逻辑
+
+##  组件开发 - 在模板中使用管道
+
+    1. | - 管道
+    2. 预置管道
+    3. 管道级联
+    4. 定制管道
+    5. 有状态管道
+    6. AsyncPipe
+    
+##  组件开发 - 在模板中处理表单输入
+ 
+    1. NgForm - 表单指令
+    2. NgControlName - 命名控件指令
+    3. NgControlGroup -命名控件组
+    4. NgFormControl - 绑定已有控件对象
+    5. NgFormModel - 绑定已有控件组
+
+##  指令开发 - 增强HTML功能
+
+    1. Directive - 定义指令元数据
+    2. inputs - 声明属性值映射
+    3. host - 声明事件监听
+    4. renderer - 使用渲染器
+
+##  服务开发 - 封装与注入
+
+    1. 服务 - 封装可复用代码
+    2. 注入服务 - providers
+    3. Injector - 注入器
+    4. Provider - 服务提供者
+    5. TOKEN - 服务标识
+    6. Provider的其他选项
+    7. Injector Tree- 注入器树
+
+##  路由管理 - 原理与应用
+
+    1. 组件路由 - 初体验
+    2. 路由 - 应用步骤
+    3. RouteConfig - 路由配置注解
+    4. RouterLink - 路由入口指令
+    5. RouteRegistry - 路由注册表
+    6. RouteParams - 路由参数
