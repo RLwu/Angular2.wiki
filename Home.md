@@ -25,11 +25,11 @@
 
 ##  快速上手
 
-    1. Why Angular2
-    2. ES6工具链
-    3. 初识Angular2
-    4. 注解/Annotation
-    5. 小结
+    [1. Why Angular2](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(1)--Why-Angular2)
+    [2. ES6工具链](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(2)--ES6%E5%B7%A5%E5%85%B7%E9%93%BE)
+    [3. 初识Angular2](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(3)--%E5%88%9D%E8%AF%86Angular2)
+    [4. 注解/Annotation](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(4)--%E6%B3%A8%E8%A7%A3Annotation)
+    [5. 小结](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(5)---%E5%B0%8F%E7%BB%93)
     
 ##  组件开发 - 声明元数据
  
