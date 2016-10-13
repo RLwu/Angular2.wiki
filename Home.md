@@ -25,20 +25,20 @@
 
 ##  快速上手
 
-* [1. Why Angular2](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(1)--Why-Angular2)
-* [2. ES6工具链](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(2)--ES6%E5%B7%A5%E5%85%B7%E9%93%BE)
-* [3. 初识Angular2](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(3)--%E5%88%9D%E8%AF%86Angular2)
-* [4. 注解/Annotation](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(4)--%E6%B3%A8%E8%A7%A3Annotation)
-* [5. 小结](https://github.com/RLwu/Angular2/wiki/%E4%B8%80%E3%80%81%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B(5)---%E5%B0%8F%E7%BB%93)
+* [1. Why Angular2](https://github.com/RLwu/Angular2/wiki/1.1--Why-Angular2)
+* [2. ES6工具链](https://github.com/RLwu/Angular2/wiki/1.2--ES6%E5%B7%A5%E5%85%B7%E9%93%BE)
+* [3. 初识Angular2](https://github.com/RLwu/Angular2/wiki/1.3--%E5%88%9D%E8%AF%86Angular2)
+* [4. 注解/Annotation](https://github.com/RLwu/Angular2/wiki/1.4--%E6%B3%A8%E8%A7%A3Annotation)
+* [5. 小结](https://github.com/RLwu/Angular2/wiki/1.5---%E5%B0%8F%E7%BB%93)
     
 ##  组件开发 - 声明元数据
  
-* [1. selector - 声明选择符](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91--%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(1)-selector---%E5%A3%B0%E6%98%8E%E9%80%89%E6%8B%A9%E7%AC%A6)
-* [2. template/templateUrl - 声明模板](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91--%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(2)-template-templateUrl---%E5%A3%B0%E6%98%8E%E6%A8%A1%E6%9D%BF)
-* [3. styles/styleUrls - 设置样式](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91-%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(3)-styles-styleUrls-%E8%AE%BE%E7%BD%AE%E6%A0%B7%E5%BC%8F)
-* [4. properties - 声明属性](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91-%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(4)-properties-%E5%A3%B0%E6%98%8E%E5%B1%9E%E6%80%A7)
-* [5. events - 声明事件](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91-%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(5)-events-%E5%A3%B0%E6%98%8E%E4%BA%8B%E4%BB%B6)
-* [6. directives - 引用指令](https://github.com/RLwu/Angular2/wiki/%E4%BA%8C%E3%80%81%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91-%E5%A3%B0%E6%98%8E%E5%85%83%E6%95%B0%E6%8D%AE-(6)-directives--%E5%BC%95%E7%94%A8%E6%8C%87%E4%BB%A4)
+* [1. selector - 声明选择符](https://github.com/RLwu/Angular2/wiki/2.1-selector---%E5%A3%B0%E6%98%8E%E9%80%89%E6%8B%A9%E7%AC%A6)
+* [2. template/templateUrl - 声明模板](https://github.com/RLwu/Angular2/wiki/2.2-template-templateUrl---%E5%A3%B0%E6%98%8E%E6%A8%A1%E6%9D%BF)
+* [3. styles/styleUrls - 设置样式](https://github.com/RLwu/Angular2/wiki/2.3-styles-styleUrls-%E8%AE%BE%E7%BD%AE%E6%A0%B7%E5%BC%8F)
+* [4. properties - 声明属性](https://github.com/RLwu/Angular2/wiki/2.4-properties-%E5%A3%B0%E6%98%8E%E5%B1%9E%E6%80%A7)
+* [5. events - 声明事件](https://github.com/RLwu/Angular2/wiki/2.5-events-%E5%A3%B0%E6%98%8E%E4%BA%8B%E4%BB%B6)
+* [6. directives - 引用指令](https://github.com/RLwu/Angular2/wiki/2.6-directives--%E5%BC%95%E7%94%A8%E6%8C%87%E4%BB%A4)
 
 ##  组件开发 - 模板基本语法
 
